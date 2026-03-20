@@ -1,2 +1,3 @@
-# prime-social-platform-uagu
-Automated issue comment bot repository
+# Prime Social Platform Uagu
+
+Automated issue comment bot repository.
